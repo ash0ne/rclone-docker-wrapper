@@ -1,3 +1,10 @@
+# [1.6.0](https://github.com/homelabdude/rclone-docker-wrapper/compare/v1.5.0...v1.6.0) (2026-12-20)
+
+
+### Features
+
+* bump docker/login-action from 4.6.0 to 4.8.0 ([#17](https://github.com/homelabdude/rclone-docker-wrapper/issues/17)) ([c057b33](https://github.com/homelabdude/rclone-docker-wrapper/commit/c057b33b6afafacacc60ac11229982c3cac988c9))
+
 # [1.5.0](https://github.com/homelabdude/rclone-docker-wrapper/compare/v1.4.0...v1.5.0) (2026-09-05)
 
 
